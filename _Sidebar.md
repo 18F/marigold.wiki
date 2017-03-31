@@ -10,7 +10,7 @@
 - [[Using prebuilt solutions]]
 - [[Tools]]
 
-**Potential solutions**
+**Synthesis**
 - [[TK]]
 
 **Research documentation**
