@@ -11,7 +11,8 @@
 - [[Tools]]
 
 **Synthesis**
-- [[TK]]
+- [[Visual design fundamentals]] [draft]
+- [[Visual design principles]] [draft]
 
 **Research documentation**
 - [[Research notes]]
