@@ -1,0 +1,8 @@
+- Visual design is the engineering of attention through formal structure.
+- It is an evolutionary creative engineering practice, not an art form.
+- Visual design is only understood in the context of perception. 
+- It is psychological and sociological as well as formal and physiological.
+- Visual design is the base interface layer for primarily visual systems.
+- Visual design affects all visual systems.
+- Its effects are measurable — if not always directly or immediately.
+- The lack of intentional visual design is not the lack of visual design.
