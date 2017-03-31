@@ -13,3 +13,7 @@
 - Be flexible not fragile.
 - Engagement supersedes control.
 - It doesn’t work until it works.
+
+Some other thoughts
+- Good enough is the starting point, not the goal.
+- Design for reality, optimize for utility. (Use real data, content, etc.)
