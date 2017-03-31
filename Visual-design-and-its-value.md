@@ -1,4 +1,3 @@
-## Visual design and its value
 **Visual design is valuable. This value is a combination of holism and detail.  Holism is complicated and interdependent. Details take time.**
 - Visual design is a critical component of basic product functionality for real users, not the first element to be triaged for MVP
 - When every decision is important, how do you communicate them all?
