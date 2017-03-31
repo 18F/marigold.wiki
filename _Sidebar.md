@@ -11,6 +11,7 @@
 - [[Tools]]
 
 **Synthesis**
+- [[Issues and potential ways forward]]
 - [[Visual design fundamentals]] [draft]
 - [[Visual design principles]] [draft]
 
