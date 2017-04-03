@@ -13,7 +13,7 @@
 - But there is a perceived power imbalance between visual design and development — between the relative importance of their concerns.
 > *“I should designing experiences not fussing over pixels.”*
 
-**Visual design has a holistic context.**
+**Visual designers value holistic experience.**
 - Success of a visual design needs to be evaluated holistically
 - Small changes can have big effects
 - Small changes may have a ripple effect
